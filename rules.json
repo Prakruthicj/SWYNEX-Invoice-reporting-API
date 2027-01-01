@@ -1,0 +1,9 @@
+{
+  "quantity_min": 1,
+  "unit_price_min": "0",
+  "tax_rate_min": "0",
+  "tax_rate_max": "100",
+  "unique_invoice_id": true,
+  "date_formats": ["%Y-%m-%d", "%d-%m-%Y"],
+  "allow_iso_datetime": true
+}
